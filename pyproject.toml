@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gridpulse-ml"
+version = "0.1.0"
+description = "Production MLOps pipeline for EV charging surge-risk prediction."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Mokshith Kumar" }]
+dependencies = [
+    "joblib>=1.4",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+]
+
+[project.optional-dependencies]
+api = [
+    "fastapi>=0.111",
+    "prometheus-client>=0.20",
+    "pydantic>=2.7",
+    "uvicorn[standard]>=0.30",
+]
+dev = [
+    "httpx>=0.28",
+    "pytest>=8.0",
+    "ruff>=0.5",
+]
+
+[project.scripts]
+gridpulse-prepare = "gridpulse_ml.prepare:main"
+gridpulse-train = "gridpulse_ml.train:main"
+gridpulse-monitor = "gridpulse_ml.monitoring:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

@@ -1,0 +1,17 @@
+{
+  "station_id": "ST-014",
+  "region": "urban_core",
+  "hour": 17,
+  "day_of_week": 2,
+  "is_weekend": 0,
+  "temperature_c": 31.4,
+  "humidity_pct": 38.0,
+  "precip_mm": 0.0,
+  "traffic_index": 86.0,
+  "local_event_score": 7.5,
+  "grid_carbon_intensity": 412.0,
+  "energy_price_cents_kwh": 34.5,
+  "available_ports": 3,
+  "recent_sessions_1h": 18,
+  "avg_session_kwh": 29.0
+}

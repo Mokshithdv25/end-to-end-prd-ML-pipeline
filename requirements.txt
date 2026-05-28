@@ -1,0 +1,11 @@
+joblib>=1.4
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+fastapi>=0.111
+prometheus-client>=0.20
+pydantic>=2.7
+uvicorn[standard]>=0.30
+httpx>=0.28
+pytest>=8.0
+ruff>=0.5
